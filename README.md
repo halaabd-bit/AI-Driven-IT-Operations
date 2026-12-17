@@ -1,104 +1,85 @@
-# AI-Driven-IT-Operations
-
 Virtual enterprise IT environment with AD, DHCP, File Server, PowerShell, and AI troubleshooting
 
+# AI-Driven IT Operations & System Administration Lab
 
-
-\# AI-Driven IT Operations \& System Administration Lab
-
-
-
-\## 📌 Project Overview
+## 📌 Project Overview
 
 A comprehensive virtual enterprise IT environment built on Windows Server 2022. This project demonstrates core System Administration skills, including infrastructure design, Active Directory management, network services, file server security, PowerShell automation, and AI-assisted troubleshooting.
 
+## 🏢 Company Scenario
 
+- **Name:** Bank
 
-\## 🏢 Company Scenario
+- **Industry:** Financial Services
 
-\- \*\*Name:\*\* Bank
+- **Size:** Small Business (8-10 employees)
 
-\- \*\*Industry:\*\* Financial Services
+- **Departments:** IT, HR, Finance, Sales
 
-\- \*\*Size:\*\* Small Business (8-10 employees)
+## 🛠️ Technologies Used
 
-\- \*\*Departments:\*\* IT, HR, Finance, Sales
+- **OS:** Windows Server 2022, Windows 10
 
+- **Core Services:** Active Directory (AD DS), DNS, DHCP, Group Policy (GPOs)
 
+- **File Server:** NTFS Permissions, Share Permissions
 
-\## 🛠️ Technologies Used
+- **Automation:** PowerShell Scripting
 
-\- \*\*OS:\*\* Windows Server 2022, Windows 10
+- **AI Layer:** Rule-based data collection and analysis
 
-\- \*\*Core Services:\*\* Active Directory (AD DS), DNS, DHCP, Group Policy (GPOs)
+- **Hypervisor:** VMware Workstation
 
-\- \*\*File Server:\*\* NTFS Permissions, Share Permissions
+## 📂 Project Structure
 
-\- \*\*Automation:\*\* PowerShell Scripting
+- 01-Project-Planning: Scenario, requirements, and architecture.
 
-\- \*\*AI Layer:\*\* Rule-based data collection and analysis
+- 02-Network-Design: IP addressing and network topology.
 
-\- \*\*Hypervisor:\*\* VMware Workstation
+- 03-Windows-Server: Server specs and roles.
 
+- 04-Active-Directory: OUs, Users, Groups, and GPOs.
 
+- 05-Network-Services: DHCP Scope and DNS configuration.
 
-\## 📂 Project Structure
+- 06-File-Server: Shares, NTFS permissions, and access control.
 
-\- `01-Project-Planning`: Scenario, requirements, and architecture.
+- 07-PowerShell: Automation scripts (AD Health, Disk Space, Bulk User Creation).
 
-\- `02-Network-Design`: IP addressing and network topology.
+- 08-AI-Layer: AI integration for automated system health analysis.
 
-\- `03-Windows-Server`: Server specs and roles.
+- 09-Troubleshooting: Real-world issues encountered and resolved.
 
-\- `04-Active-Directory`: OUs, Users, Groups, and GPOs.
+- 10-Testing: Verification and test results.
 
-\- `05-Network-Services`: DHCP Scope and DNS configuration.
+- 11-Screenshots: Visual documentation of all phases.
 
-\- `06-File-Server`: Shares, NTFS permissions, and access control.
+## 🚀 Key Features & Achievements
 
-\- `07-PowerShell`: Automation scripts (AD Health, Disk Space, Bulk User Creation).
+1. **Centralized Identity Management:** Secure AD environment with department-based OUs and Groups.
 
-\- `08-AI-Layer`: AI integration for automated system health analysis.
+2. **Network Services:** Automated IP assignment (DHCP) and name resolution (DNS).
 
-\- `09-Troubleshooting`: Real-world issues encountered and resolved.
+3. **Data Security:** Isolated File Server shares using precise NTFS and Share permissions.
 
-\- `10-Testing`: Verification and test results.
+4. **Automation:** PowerShell scripts for daily SysAdmin tasks.
 
-\- `11-Screenshots`: Visual documentation of all phases.
+5. **AI Troubleshooting:** Automated collection of system health (JSON) and rule-based analysis for issues like DNS failure, Disk Space, and Service failures.
 
+## 🧠 Troubleshooting Highlights
 
+During this project, several real-world issues were encountered and resolved (documented in 09-Troubleshooting):
 
-\## 🚀 Key Features \& Achievements
+- DHCP Service Restart Failure
 
-1\. \*\*Centralized Identity Management:\*\* Secure AD environment with department-based OUs and Groups.
+- Backup Destination & Credential Issues
 
-2\. \*\*Network Services:\*\* Automated IP assignment (DHCP) and name resolution (DNS).
+- AD OU Deletion Protection
 
-3\. \*\*Data Security:\*\* Isolated File Server shares using precise NTFS and Share permissions.
+- GPO Precedence Conflicts
 
-4\. \*\*Automation:\*\* PowerShell scripts for daily SysAdmin tasks.
+## 👩‍💻 Author
 
-5\. \*\*AI Troubleshooting:\*\* Automated collection of system health (JSON) and rule-based analysis for issues like DNS failure, Disk Space, and Service failures.
+**Hala Abdullah**
 
-
-
-\## 🧠 Troubleshooting Highlights
-
-During this project, several real-world issues were encountered and resolved (documented in `09-Troubleshooting`):
-
-\- DHCP Service Restart Failure
-
-\- Backup Destination \& Credential Issues
-
-\- AD OU Deletion Protection
-
-\- GPO Precedence Conflicts
-
-
-
-\## 👩‍💻 Author
-
-\*\*Hala Abdullah\*\*
-
-\- GitHub: \[@halaabd-bit](https://github.com/halaabd-bit)
-
+- GitHub: [@halaabd-bit](https://github.com/halaabd-bit)
